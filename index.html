@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lele Creative Studio | Creative Visuals for Brands</title>
+  <meta name="description" content="Lele Creative Studio creates visual identities, content, and digital assets for brands, agencies, and companies that need professional, memorable, and strategic design." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#" class="brand" aria-label="Lele Creative Studio Home">
+        <img src="assets/logo.jpg" alt="Lele Creative Studio Logo" class="brand-logo" />
+        <span>Lele Creative Studio</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-i18n="navAbout">About Me</a></li>
+        <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#services" data-i18n="navServices">Services</a></li>
+        <li><a href="#contact" class="nav-cta" data-i18n="navContact">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Language Switch -->
+  <div class="language-switch" aria-label="Language selector">
+    <button type="button" class="language-option" data-lang="es">ES</button>
+    <button type="button" class="language-option active" data-lang="en">EN</button>
+  </div>
+
+  <main>
+    <section class="hero section-padding">
+      <div class="hero-bg-shape shape-one"></div>
+      <div class="hero-bg-shape shape-two"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow" data-i18n="heroEyebrow">Creative Studio / Visual Identity / Content</div>
+          <h1 data-i18n="heroTitle">Creative design that connects.</h1>
+          <p data-i18n="heroText">Lele Creative Studio creates visual identities, content, and digital assets for brands, agencies, and companies that need professional, memorable, and strategic design.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-outline" data-i18n="viewProjects">View Projects</a>
+            <a href="#services" class="btn btn-outline" data-i18n="servicesButton">Services</a>
+          <!--  <a href="mailto:hello.lelecreative@gmail.com" class="btn btn-primary" data-i18n="contactMe">Contact Me</a>  -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about section-padding" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <div class="about-frame">
+            <div class="about-placeholder"><span>Visual Storytelling</span></div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <div class="section-label" data-i18n="aboutLabel">About Me</div>
+          <h2 data-i18n="aboutTitle">A creative studio built for brands, campaigns, and visual impact.</h2>
+          <p data-i18n="aboutText">Lele Creative Studio is a creative design brand focused on building strong visual experiences for brands, companies, and agencies. From studio work to on-field content creation, the studio combines strategy, creativity, and professional execution to deliver visuals that connect with audiences and elevate brand presence.</p>
+          <div class="about-tags">
+            <span data-i18n="tagBrandIdentity">Brand Identity</span>
+            <span data-i18n="tagSocialMedia">Social Media Visuals</span>
+            <span data-i18n="tagOnSiteContent">On-site Content</span>
+            <span data-i18n="tagCampaignDesign">Campaign Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Partners / Companies Section -->
+    <section class="brand-partners section-padding" id="brands">
+      <div class="container">
+        <div class="brand-partners-box reveal">
+          <div class="brand-partners-content">
+            <div class="section-label" data-i18n="brandsLabel">Trusted Creative Work</div>
+            <h2 data-i18n="brandsTitle">Brands and companies that have trusted her creative vision.</h2>
+            <p data-i18n="brandsText">A visual snapshot of companies and brands where Lele Creative Studio has contributed with creative direction, content, design, and visual storytelling.</p>
+          </div>
+
+          <div class="brand-partners-visual">
+            <img src="assets/logos-empresas.png" alt="Logos of companies Lele Creative Studio has worked with" class="brand-logos-image" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section" aria-label="Studio statistics">
+      <div class="container stats-grid reveal">
+        <div class="stat-card"><h3 data-count="6">0</h3><p data-i18n="activeClients">Active Clients</p></div>
+        <div class="stat-card"><h3 data-count="500">0</h3><p data-i18n="contentsProduced">Videos / Contents Produced</p></div>
+        <div class="stat-card"><h3 data-count="1000000">0</h3><p data-i18n="views">Views</p></div>
+      </div>
+    </section>
+
+    <section class="projects section-padding" id="projects">
+      <div class="container">
+        <div class="projects-featured-layout reveal">
+          <div class="projects-featured-copy">
+            <div class="section-label" data-i18n="projectsLabel">Projects</div>
+            <h2 data-i18n="projectsTitle">Work that makes brands feel memorable.</h2>
+            <p data-i18n="projectsText">A compact showcase of campaigns, social media visuals, brand identity systems, and content direction created to connect brands with their audience.</p>
+            <a href="#projectGallery" class="project-view-link" data-i18n="viewAllProjects">View all projects</a>
+          </div>
+
+          <div class="featured-project-card" data-featured-project>
+            <div class="featured-project-media red-theme">
+              <span class="featured-number">01</span>
+              <div class="featured-project-content">
+                <span class="project-category" data-i18n="featuredCategory">Brand Campaign</span>
+                <h3 data-i18n="featuredTitle">Wendy’s Brand Campaign</h3>
+                <p data-i18n="featuredText">A bold visual campaign concept designed to reinforce brand personality, content consistency, and digital presence.</p>
+                <button type="button" class="featured-btn" data-open-project="wendys" data-i18n="viewProject">View project</button>
+              </div>
+              <div class="featured-artwork">
+                <span>W</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="selected-work-row reveal" id="projectGallery">
+          <div class="selected-work-header">
+            <h3 data-i18n="moreSelectedWork">More selected work</h3>
+            <div class="selected-work-controls">
+              <button type="button" class="selected-arrow" data-work-prev aria-label="Previous projects">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button type="button" class="selected-arrow" data-work-next aria-label="Next projects">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="selected-work-track" data-selected-work-track>
+            <article class="work-mini-card" data-open-project="social">
+              <div class="work-mini-media pink-gradient"><span>SM</span></div>
+              <div class="work-mini-info">
+                <h4 data-i18n="socialProjectTitle">Social Media Campaign</h4>
+                <span data-i18n="socialProjectCategory">Social Media</span>
+                <button type="button" aria-label="Open Social Media Campaign"><i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </article>
+
+            <article class="work-mini-card" data-open-project="identity">
+              <div class="work-mini-media cream-gradient"><span>ID</span></div>
+              <div class="work-mini-info">
+                <h4 data-i18n="identityProjectTitle">Brand Identity Design</h4>
+                <span data-i18n="identityProjectCategory">Visual Identity</span>
+                <button type="button" aria-label="Open Brand Identity Design"><i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </article>
+
+            <article class="work-mini-card" data-open-project="reels">
+              <div class="work-mini-media green-gradient"><span>RE</span></div>
+              <div class="work-mini-info">
+                <h4 data-i18n="reelsProjectTitle">Reels & Content Creation</h4>
+                <span data-i18n="reelsProjectCategory">Content Creation</span>
+                <button type="button" aria-label="Open Reels and Content Creation"><i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </article>
+
+            <article class="work-mini-card" data-open-project="dove">
+              <div class="work-mini-media soft-pink-gradient"><span>DV</span></div>
+              <div class="work-mini-info">
+                <h4 data-i18n="doveProjectTitle">Dove Campaign Visual System</h4>
+                <span data-i18n="doveProjectCategory">Brand Campaign</span>
+                <button type="button" aria-label="Open Dove Campaign Visual System"><i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </article>
+
+            <article class="work-mini-card" data-open-project="ugc">
+              <div class="work-mini-media phone-gradient"><span>UGC</span></div>
+              <div class="work-mini-info">
+                <h4 data-i18n="ugcProjectTitle">UGC Content Production</h4>
+                <span data-i18n="ugcProjectCategory">Content Creation</span>
+                <button type="button" aria-label="Open UGC Content Production"><i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-modal" data-project-modal aria-hidden="true">
+        <div class="project-modal-overlay" data-close-project></div>
+        <div class="project-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+          <button type="button" class="project-modal-close" data-close-project aria-label="Close project modal">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+
+          <div class="project-modal-media">
+            <button type="button" class="modal-media-arrow modal-media-prev" data-modal-prev aria-label="Previous project media">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="modal-media-stage" data-modal-media-stage>
+              <div class="modal-media-slide active"><span>01</span></div>
+              <div class="modal-media-slide"><span>02</span></div>
+              <div class="modal-media-slide"><span>03</span></div>
+            </div>
+
+            <button type="button" class="modal-media-arrow modal-media-next" data-modal-next aria-label="Next project media">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <div class="modal-media-thumbs" data-modal-thumbs>
+              <button type="button" class="active" data-modal-thumb="0" aria-label="View media 1"></button>
+              <button type="button" data-modal-thumb="1" aria-label="View media 2"></button>
+              <button type="button" data-modal-thumb="2" aria-label="View media 3"></button>
+            </div>
+          </div>
+
+          <div class="project-modal-content">
+            <span class="project-modal-category" data-modal-category>Brand Campaign</span>
+            <h3 id="projectModalTitle" data-modal-title>Wendy’s Brand Campaign</h3>
+            <p data-modal-description>A bold visual campaign concept designed to reinforce brand personality, content consistency, and digital presence.</p>
+
+            <div class="project-modal-services">
+              <strong data-i18n="modalServicesLabel">Services:</strong>
+              <span data-modal-services>Creative direction, graphic design, social content direction</span>
+            </div>
+
+            <a href="mailto:hello.lelecreative@gmail.com" class="project-modal-btn" data-i18n="requestSimilarProject">Request similar project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label" data-i18n="servicesLabel">Extra Services</div>
+          <h2 data-i18n="servicesTitle">Web design, landing pages, and brand identity built with strategy.</h2>
+          <p data-i18n="servicesText">Personalized creative services for brands that need more than visuals: digital presence, conversion-focused design, and a professional identity.</p>
+        </div>
+
+        <div class="services-carousel reveal" data-services-carousel>
+          <button class="services-arrow services-prev" type="button" data-services-prev aria-label="Previous service">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <div class="services-track">
+            <article class="service-card active">
+              <span class="service-kicker" data-i18n="serviceLandingKicker">Conversion Focused</span>
+              <h3 data-i18n="serviceLandingTitle">Landing Page</h3>
+              <p data-i18n="serviceLandingText">A page designed to convert visitors into clients. Perfect for selling a service or capturing leads.</p>
+
+              <div class="service-includes">
+                <h4 data-i18n="includesTitle">Includes</h4>
+                <ul>
+                  <li data-i18n="landingIncludeOne">Custom mobile-first design</li>
+                  <li data-i18n="landingIncludeTwo">Optimized for conversion</li>
+                  <li data-i18n="landingIncludeThree">Integrated form or WhatsApp</li>
+                  <li data-i18n="landingIncludeFour">Delivery in 5–7 business days</li>
+                  <li data-i18n="landingIncludeFive">One revision round</li>
+                </ul>
+              </div>
+
+              <p class="service-reserve" data-i18n="reserveText">Reserve with 50%</p>
+              <a href="https://wa.me/50376655109?text=Hola%20Lele%20Creative%20Studio,%20quiero%20cotizar%20mi%20Landing%20Page" class="service-btn" target="_blank" rel="noopener noreferrer" data-i18n="quoteWebsite">Quote your Website</a>
+            </article>
+
+            <article class="service-card">
+              <span class="service-kicker" data-i18n="serviceWebsiteKicker">Professional Presence</span>
+              <h3 data-i18n="serviceWebsiteTitle">Website</h3>
+              <p data-i18n="serviceWebsiteText">Your complete website: home, services, about me, contact and more. A professional online presence.</p>
+
+              <div class="service-includes">
+                <h4 data-i18n="includesTitle">Includes</h4>
+                <ul>
+                  <li data-i18n="websiteIncludeOne">3 to 5 custom pages</li>
+                  <li data-i18n="websiteIncludeTwo">Full responsive design</li>
+                  <li data-i18n="websiteIncludeThree">Intuitive navigation</li>
+                  <li data-i18n="websiteIncludeFour">Basic SEO configuration</li>
+                  <li data-i18n="websiteIncludeFive">Delivery in 10–14 business days</li>
+                  <li data-i18n="websiteIncludeSix">Two revision rounds</li>
+                </ul>
+              </div>
+
+              <p class="service-reserve" data-i18n="reserveText">Reserve with 50%</p>
+              <a href="https://wa.me/50376655109?text=Hola%20Lele%20Creative%20Studio,%20quiero%20cotizar%20mi%20Sitio%20Web" class="service-btn" target="_blank" rel="noopener noreferrer" data-i18n="quoteWebsite">Quote your Website</a>
+            </article>
+
+            <article class="service-card">
+              <span class="service-kicker" data-i18n="serviceBrandKicker">Brand System</span>
+              <h3 data-i18n="serviceBrandTitle">Brand Identity</h3>
+              <p data-i18n="serviceBrandText">Visual identity, brand direction, colors, typography, and digital assets designed to make your brand look consistent and memorable.</p>
+
+              <div class="service-includes">
+                <h4 data-i18n="includesTitle">Includes</h4>
+                <ul>
+                  <li data-i18n="brandIncludeOne">Visual identity direction</li>
+                  <li data-i18n="brandIncludeTwo">Color palette and typography</li>
+                  <li data-i18n="brandIncludeThree">Social media visual guidelines</li>
+                  <li data-i18n="brandIncludeFour">Brand assets ready for digital use</li>
+                </ul>
+              </div>
+
+              <p class="service-reserve" data-i18n="reserveText">Reserve with 50%</p>
+              <a href="https://wa.me/50376655109?text=Hola%20Lele%20Creative%20Studio,%20quiero%20cotizar%20identidad%20de%20marca" class="service-btn" target="_blank" rel="noopener noreferrer" data-i18n="quoteBrand">Quote your Brand</a>
+            </article>
+
+            <article class="service-card">
+              <span class="service-kicker" data-i18n="serviceMobileKicker">Mobile Experience</span>
+              <h3 data-i18n="serviceMobileTitle">Mobile App Visual Experience</h3>
+              <p data-i18n="serviceMobileText">Visual concept, mobile-first interface direction, and app-style screens for brands that want to present a polished mobile experience.</p>
+
+              <div class="service-includes">
+                <h4 data-i18n="includesTitle">Includes</h4>
+                <ul>
+                  <li data-i18n="mobileIncludeOne">Mobile-first visual concept</li>
+                  <li data-i18n="mobileIncludeTwo">App-style interface screens</li>
+                  <li data-i18n="mobileIncludeThree">User experience flow direction</li>
+                  <li data-i18n="mobileIncludeFour">Brand-aligned visual design</li>
+                </ul>
+              </div>
+
+              <p class="service-reserve" data-i18n="reserveText">Reserve with 50%</p>
+              <a href="https://wa.me/50376655109?text=Hola%20Lele%20Creative%20Studio,%20quiero%20cotizar%20una%20experiencia%20movil" class="service-btn" target="_blank" rel="noopener noreferrer" data-i18n="quoteMobile">Quote Mobile Design</a>
+            </article>
+          </div>
+
+          <button class="services-arrow services-next" type="button" data-services-next aria-label="Next service">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+
+          <div class="services-dots" aria-label="Services carousel pagination">
+            <button type="button" class="services-dot active" data-services-dot="0" aria-label="Go to service 1"></button>
+            <button type="button" class="services-dot" data-services-dot="1" aria-label="Go to service 2"></button>
+            <button type="button" class="services-dot" data-services-dot="2" aria-label="Go to service 3"></button>
+            <button type="button" class="services-dot" data-services-dot="3" aria-label="Go to service 4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-padding" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <h2 data-i18n="contactTitle">Let’s create something memorable together.</h2>
+          <p data-i18n="contactText">For collaborations, brand projects, campaigns, or creative direction, contact Lele Creative Studio.</p>
+          <a href="mailto:hello.lelecreative@gmail.com" class="btn btn-light" data-i18n="emailMe">Email Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="Lele Creative Studio Logo" />
+        <h3>Lele Creative Studio</h3>
+        <p>Creative visuals for brands that want to stand out.</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <a href="mailto:hello.lelecreative@gmail.com">hello.lelecreative@gmail.com</a>
+      </div>
+      <div class="footer-social">
+        <h4>Social</h4>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/lele.mdez?igsh=MTdhNWt3d3U1NnR2"
+             aria-label="Instagram"
+             target="_blank"
+             rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.tiktok.com/@lele.mdez?_r=1&_t=ZS-971wOBYDYwf"
+             aria-label="TikTok"
+             target="_blank"
+             rel="noopener noreferrer">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Lele Creative Studio. All rights reserved.</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
